@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-10-11T14:28:34Z",
+  "updated": "2026-11-29T16:10:50Z",
   "streaming": {
     "playbackUrl": "https://vod.kringvarp.fo/redirect/{mode}/_definst_/smil:smil/{mode}/{media}.smil?type=m3u8",
     "thumbnailsUrl": "https://vod.kringvarp.fo:8081/{mode}/{created}/thumbs/{media}/{media}_thumbs.vtt"
@@ -4917,6 +4917,572 @@
           "image": "https://kvf.fo/sites/default/files/styles/podcastmyndir/public/ha-kejseren-600x394_0.jpg",
           "order": 1,
           "published": "2020-05-05T20:00:00+01:00"
+        }
+      ]
+    },
+    {
+      "id": "i-mumidali",
+      "title": "Í Mumidali",
+      "order": 32,
+      "mode": "video",
+      "kind": "series",
+      "episodes": [
+        {
+          "id": "i-mumidali-214838",
+          "title": "Lítla Mý flytur inn",
+          "media": "BTA00747_BL1849_I_Mumidali_1_15102026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/i-mumidali?sid=214838",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/ep101_4-c.jpg",
+          "order": 1,
+          "published": "2026-10-15T16:19:00+01:00"
+        },
+        {
+          "id": "i-mumidali-214830",
+          "title": "Várvísan",
+          "media": "BTA00748_BL1849_I_Mumidali_2_22102026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/i-mumidali?sid=214830",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/ep102_5-c.jpg",
+          "order": 2,
+          "published": "2026-10-27T15:20:00+00:00"
+        },
+        {
+          "id": "i-mumidali-214825",
+          "title": "Síðsti drekin",
+          "media": "BTA00749_BL1849_I_Mumidali_3_29102026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/i-mumidali?sid=214825",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/ep103_4-c_0.jpg",
+          "order": 3,
+          "published": "2026-10-27T15:21:00+00:00"
+        },
+        {
+          "id": "i-mumidali-215635",
+          "title": "Flótandi leikhús",
+          "media": "BTA00750_BL1849_I_Mumidali_4_05112026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/i-mumidali?sid=215635",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/ep104_3-c.jpg",
+          "order": 4,
+          "published": "2026-10-30T11:45:00+00:00"
+        },
+        {
+          "id": "i-mumidali-214839",
+          "title": "Gylti halin",
+          "media": "BTA00751_BL1849_I_Mumidali_5_12112026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/i-mumidali?sid=214839",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/ep105_5-c.jpg",
+          "order": 5,
+          "published": "2026-10-30T14:43:00+00:00"
+        },
+        {
+          "id": "i-mumidali-214841",
+          "title": "Hattifnattaoyggin",
+          "media": "BTA00752_BL1849_I_Mumidali_6_19112026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/i-mumidali?sid=214841",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/ep106_4-c.jpg",
+          "order": 6,
+          "published": "2026-10-30T14:44:00+00:00"
+        },
+        {
+          "id": "i-mumidali-214840",
+          "title": "Mumrikur og parkvørðurin",
+          "media": "BTA00753_BL1849_I_Mumidali_7_26112026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/i-mumidali?sid=214840",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/ep107_2-c.jpg",
+          "order": 7,
+          "published": "2026-10-30T14:45:00+00:00"
+        },
+        {
+          "id": "i-mumidali-215460",
+          "title": "Drekafiskur",
+          "media": "BTA00754_BL1849_I_Mumidali_8_07012027",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/i-mumidali?sid=215460",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/ep108_1-c_0.jpg",
+          "order": 8,
+          "published": "2026-10-30T14:46:00+00:00"
+        },
+        {
+          "id": "i-mumidali-215463",
+          "title": "Murran",
+          "media": "BTA00755_BL1849_I_Mumidali_9_14012027",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/i-mumidali?sid=215463",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/ep109_3-c.jpg",
+          "order": 9,
+          "published": "2026-10-30T14:47:00+00:00"
+        },
+        {
+          "id": "i-mumidali-215637",
+          "title": "Arbeiðsgentan",
+          "media": "BTA00756_BL1849_I_Mumidali_10_21012027",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/i-mumidali?sid=215637",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/ep110_6-c.jpg",
+          "order": 10,
+          "published": "2026-11-25T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "blaa",
+      "title": "Bluey ",
+      "order": 33,
+      "mode": "video",
+      "kind": "series",
+      "episodes": [
+        {
+          "id": "blaa-214811",
+          "title": "Gandasylofonin - Bláa 1",
+          "media": "BL1850_1_Blaa_Gandasylofonin_2026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/blaa?sid=214811",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/blaa_1.png",
+          "order": 1,
+          "published": "2026-10-15T12:04:00+01:00"
+        },
+        {
+          "id": "blaa-215453",
+          "title": "Sjúkrahús - Bláa 2.partur",
+          "media": "BL1850_2_Blaa_Sjukrahus_2026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/blaa?sid=215453",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/blaa_2.png",
+          "order": 2,
+          "published": "2026-10-26T10:00:00+00:00"
+        },
+        {
+          "id": "blaa-215456",
+          "title": "Uppi í luftini - Bláa 3.partur",
+          "media": "BL1850_3_Blaa_UppiILuftini_2026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/blaa?sid=215456",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/blaa_3.png",
+          "order": 3,
+          "published": "2026-10-27T14:04:00+00:00"
+        },
+        {
+          "id": "blaa-215466",
+          "title": "Pápabottur - Bláa 4.partur",
+          "media": "BL1850_4_Blaa_Papabottur_2026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/blaa?sid=215466",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/blaa_4.png",
+          "order": 4,
+          "published": "2026-10-27T15:20:00+00:00"
+        },
+        {
+          "id": "blaa-215467",
+          "title": "Skuggaland . Bláa 5.partur",
+          "media": "BL1850_5_Blaa_Skuggaland_2026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/blaa?sid=215467",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/blaa_5.png",
+          "order": 5,
+          "published": "2026-10-27T15:25:00+00:00"
+        },
+        {
+          "id": "blaa-215468",
+          "title": "Vikuskiftið - Bláa 6.partur",
+          "media": "BL1850_6_Blaa_Vikuskiftid_2026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/blaa?sid=215468",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/blaa_7.png",
+          "order": 6,
+          "published": "2026-10-27T15:30:00+00:00"
+        },
+        {
+          "id": "blaa-215469",
+          "title": "Grillveitsla - Bláa 7.partur",
+          "media": "BL1850_7_Blaa_Grillveitsla_2026",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/blaa?sid=215469",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/blaa_7_0.png",
+          "order": 7,
+          "published": "2026-10-27T15:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "frumskogardjorid-hugo",
+      "title": "Frumskogardjorid hugo",
+      "order": 34,
+      "mode": "video",
+      "kind": "film",
+      "episodes": [
+        {
+          "id": "frumskogardjorid-hugo-172485",
+          "title": "Frumskógardjórið Hugo",
+          "media": "BTA00161_BL1614_Skogardyrid_Hugo",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/frumskogardjorid-hugo?sid=172485",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/hugo_mynd.png",
+          "order": 1,
+          "published": "2024-03-20T13:23:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "vinus-og-vimus-sangir",
+      "title": "Vinus og vimus sangir",
+      "order": 35,
+      "mode": "video",
+      "kind": "series",
+      "episodes": [
+        {
+          "id": "vinus-og-vimus-sangir-87420",
+          "title": "Heystið, tað er júst nú komið",
+          "media": "VIN1_SANG1",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87420",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur1.png",
+          "order": 1,
+          "published": "2018-11-07T14:24:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87421",
+          "title": "Eg eigi mær ein lítlan vin",
+          "media": "VIN1_SANG2",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87421",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur2.png",
+          "order": 2,
+          "published": "2018-11-07T14:25:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87422",
+          "title": "Høvd, akslar, knø og tær",
+          "media": "VIN1_SANG3",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87422",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur3.png",
+          "order": 3,
+          "published": "2018-11-07T14:26:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87423",
+          "title": "Súrepli, banan",
+          "media": "VIN1_SANG4",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87423",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur4.png",
+          "order": 4,
+          "published": "2018-11-07T14:27:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87424",
+          "title": "Hinumegin vindeygað",
+          "media": "VIN1_SANG5",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87424",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur5.png",
+          "order": 5,
+          "published": "2018-11-07T14:28:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87425",
+          "title": "Eitt, tvey og trý ...",
+          "media": "VIN1_SANG6",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87425",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur6.png",
+          "order": 6,
+          "published": "2018-11-07T14:29:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87426",
+          "title": "Kennir tú blómurnar",
+          "media": "VIN1_SANG7",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87426",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur7.png",
+          "order": 7,
+          "published": "2018-11-07T14:30:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87427",
+          "title": "Eg banki, eg buki",
+          "media": "VinVimSANG_1",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87427",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur8.png",
+          "order": 8,
+          "published": "2018-11-07T14:32:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87428",
+          "title": "Mær hóvar blómur",
+          "media": "VinVimSANG_2",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87428",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur9.png",
+          "order": 9,
+          "published": "2018-11-07T14:33:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87429",
+          "title": "Eg veit eitt spógvareiður",
+          "media": "VinVimSANG_3",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87429",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur3.png",
+          "order": 10,
+          "published": "2018-11-07T14:34:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87430",
+          "title": "Dýrini fóru í tvey og tvey",
+          "media": "VinVimSANG_4",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87430",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur4.png",
+          "order": 11,
+          "published": "2018-11-07T14:35:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87432",
+          "title": "Pápi Sjúrða",
+          "media": "VinVimSANG_5",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87432",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur5.png",
+          "order": 12,
+          "published": "2018-11-07T14:36:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87433",
+          "title": "Sólin skínur á bláan sjógv",
+          "media": "VinVimSANG_6",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87433",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur6.png",
+          "order": 13,
+          "published": "2018-11-07T14:37:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87434",
+          "title": "A, á, b, d, ð",
+          "media": "VinVimSANG_7",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87434",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur8.png",
+          "order": 14,
+          "published": "2018-11-07T14:38:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-87435",
+          "title": "Hvat hendir hinumegin jørðina",
+          "media": "VinVimSANG_8",
+          "created": "2018",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=87435",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinussangur9.png",
+          "order": 15,
+          "published": "2018-11-07T14:39:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-171480",
+          "title": "Kongaríkið í Bábylon",
+          "media": "VinVim_Sangur_s3_ep2_Kongarikid_i_Babylon",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=171480",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/kongarikid_i_babylon_sangir_3._umfar_2._partur.jpg",
+          "order": 16,
+          "published": "2024-03-01T14:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-171479",
+          "title": "Gott ókeypis bað",
+          "media": "VinVim_Sangur_s3_ep1_Gott_okeypis_bad",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=171479",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/gott_okeypis_bad_sangir_3._umfar_1._partur.jpg",
+          "order": 17,
+          "published": "2024-03-01T14:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-171578",
+          "title": "Karin",
+          "media": "VinVim_Sangur_s3_ep4_Karin",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=171578",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/karin_sangur_3._umfar_4._partur.jpg",
+          "order": 18,
+          "published": "2024-03-04T10:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-171579",
+          "title": "Barnabros",
+          "media": "VinVim_Sangur_s3_ep3_Barnabros",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=171579",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/barnrabros_sangur_3._umfar_3._partur.jpg",
+          "order": 19,
+          "published": "2024-03-04T10:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-172747",
+          "title": "Fingulingurin",
+          "media": "VinVim_Sangur_s3_ep5_Fingulingurin",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=172747",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/fingulingurin.jpg",
+          "order": 20,
+          "published": "2024-03-27T12:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-172857",
+          "title": "Gávusangurin",
+          "media": "VinVim_Sangur_s3_ep6_Gavusangurin",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=172857",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/gavusangurin.jpg",
+          "order": 21,
+          "published": "2024-03-27T12:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-172871",
+          "title": "Hjólini á bussi",
+          "media": "VinVim_Sangur_s3_ep7_Hjolini_a_bussi",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=172871",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/hjolini_a_bussinum.jpg",
+          "order": 22,
+          "published": "2024-03-27T12:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-173710",
+          "title": "Sjórænarar í Føroyum",
+          "media": "MIL03039_VinVim_Sangur_s3_ep8_Sjoraenarar_i_Foeroyum",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=173710",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/sjoraenarar_i_foroyum.jpg",
+          "order": 23,
+          "published": "2024-04-17T12:00:00+01:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-173714",
+          "title": "Antarungin Andras og høsnarungin Hans",
+          "media": "MIL03040_VinVim_Sangur_s3_ep9_Antarungin_Andrass",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=173714",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/antarungin_andras_og_hosnarungin_hans.jpg",
+          "order": 24,
+          "published": "2024-04-17T12:00:00+01:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-174586",
+          "title": "Føðingardagsbamsan",
+          "media": "MIL03074_VinVim_Sangur_s3_ep10_Fodingardagsbamsan",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=174586",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/fodingardagsbamsan.png",
+          "order": 25,
+          "published": "2024-05-03T16:16:00+01:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-182722",
+          "title": "Meg minnist eina mynd",
+          "media": "VinusVimus_S4_SANG01_Meg_minnist_eina_mynd",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=182722",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/meg_minnist_eina_mynd.png",
+          "order": 26,
+          "published": "2024-11-01T12:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-183060",
+          "title": "Eg ynski mær Egyptaland",
+          "media": "VinusVimus_S4_SANG02_Eg_ynski_maer_Egyptaland",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=183060",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/egypta.png",
+          "order": 27,
+          "published": "2024-11-04T11:56:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-183075",
+          "title": "Dólgavísan",
+          "media": "VinusVimus_S4_SANG03_Dolgavisan",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=183075",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/dolga.png",
+          "order": 28,
+          "published": "2024-11-04T13:30:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-183079",
+          "title": "Kúlla Knút",
+          "media": "VinusVimus_S4_SANG04_KullaKnut",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=183079",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/kulla.png",
+          "order": 29,
+          "published": "2024-11-04T13:38:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-183082",
+          "title": "Tokið",
+          "media": "VinusVimus_S4_SANG05_Tokid",
+          "created": "2024",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=183082",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/tokid.png",
+          "order": 30,
+          "published": "2024-11-04T13:46:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-184358",
+          "title": "Eg eri ein lítil luftballón",
+          "media": "VinusVimus_S4_SANG06_Eg_eri_ein_litil_luftballon",
+          "created": "2025",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=184358",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/luftballon.png",
+          "order": 31,
+          "published": "2025-01-03T12:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-184349",
+          "title": "Piparkøkubakarasangurin",
+          "media": "VinusVimus_S4_SANG07_Piparkokubakarasangurin",
+          "created": "2025",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=184349",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/eps._7.png",
+          "order": 32,
+          "published": "2025-01-10T12:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-184360",
+          "title": "Lummalykta Óli",
+          "media": "VinusVimus_S4_SANG08_LummalyktaOli",
+          "created": "2025",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=184360",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/lummalyktaoli.png",
+          "order": 33,
+          "published": "2025-01-17T12:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-184367",
+          "title": "Hikkuni tikkuni tokkuni",
+          "media": "VinusVimus_S4_SANG09_Hikkuni_tikkuni_tokkuni",
+          "created": "2025",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=184367",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/hikkuni.png",
+          "order": 34,
+          "published": "2025-01-24T12:00:00+00:00"
+        },
+        {
+          "id": "vinus-og-vimus-sangir-184372",
+          "title": "Vinasangurin",
+          "media": "VinusVimus_S4_SANG10_Vinasangurin",
+          "created": "2025",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/vinus-og-vimus-sangir?sid=184372",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinasangur.png",
+          "order": 35,
+          "published": "2025-01-31T12:00:00+00:00"
         }
       ]
     }
