@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-29T16:10:50Z",
+  "updated": "2026-12-24T16:53:52Z",
   "streaming": {
     "playbackUrl": "https://vod.kringvarp.fo/redirect/{mode}/_definst_/smil:smil/{mode}/{media}.smil?type=m3u8",
     "thumbnailsUrl": "https://vod.kringvarp.fo:8081/{mode}/{created}/thumbs/{media}/{media}_thumbs.vtt"
@@ -5483,6 +5483,24 @@
           "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/vinasangur.png",
           "order": 35,
           "published": "2025-01-31T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "folk-og-dolgar-i-kardumummubynum",
+      "title": "Folk og dolgar i kardumummubynum Filmur",
+      "order": 36,
+      "mode": "video",
+      "kind": "film",
+      "episodes": [
+        {
+          "id": "folk-og-dolgar-i-kardumummubynum-218432",
+          "title": "Fólk og dólgar í Kardumummubýnum",
+          "media": "BTA00760_Folk_og_dolgar_STEREO_ok",
+          "created": "2026",
+          "sourcePage": "https://kvf.fo/vit/sending/sv/folk-og-dolgar-i-kardumummubynum",
+          "image": "https://kvf.fo/sites/default/files/styles/news_xtra_xtra_large/public/design_uden_navn_32.png",
+          "order": 1
         }
       ]
     }
